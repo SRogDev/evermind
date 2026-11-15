@@ -1,15 +1,10 @@
-# Evermind CI
-
-Lightweight checks for the research foundation. CPU only.
-
-- Installs the package in a CPU-compatible environment.
-- Runs the minimal test suite (package import + PyTorch availability).
-- Checks formatting/linting with Ruff.
-- Does **not** download SmolLM3 weights.
-- Does **not** download datasets.
-- Does **not** run model training.
-
-```yaml
+# Evermind CI — lightweight checks for the research foundation. CPU only.
+# - Installs the package in a CPU-compatible environment.
+# - Runs the minimal test suite (package import + PyTorch availability).
+# - Checks formatting/linting with Ruff.
+# - Does NOT download SmolLM3 weights.
+# - Does NOT download datasets.
+# - Does NOT run model training.
 name: CI
 
 on:
@@ -39,4 +34,3 @@ jobs:
 
       - name: Tests (CPU smoke test)
         run: uv run pytest -q
-```

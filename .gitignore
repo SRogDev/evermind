@@ -40,3 +40,5 @@ outputs/
 .env
 .env.*
 !.env.example
+kaggle.json
+.kaggle/

@@ -173,6 +173,7 @@ evermind/
 │   ├── research-charter.md    # Vision, problem, questions, hypotheses, scope
 │   ├── problem-definition.md  # Formal definitions (event, state, signal, ...)
 │   ├── continuous-intelligence-principles.md  # The Section 2 invariants
+│   ├── kaggle.md              # Kaggle GPU runbook: setup, quotas, smoke test
 │   ├── architecture/          # Conceptual architecture research (no selection)
 │   │   ├── overview.md
 │   │   ├── internal-state-and-continuity.md
@@ -194,7 +195,7 @@ evermind/
 ├── experiments/               # Future experiment organization + config template
 ├── tests/unit/                # CPU smoke test (import + PyTorch available)
 ├── tests/integration/         # Reserved for future integration tests
-├── scripts/                   # Reserved for future research tooling
+├── scripts/                   # kaggle_smoke.py: verify Kaggle GPU access
 └── .github/workflows/ci.yml   # CPU CI: install, tests, lint/format — no weights
 ```
 
